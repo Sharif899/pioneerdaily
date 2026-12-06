@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pioneer Daily — Learn Pi, one day at a time</title>
+<link rel="stylesheet" href="/static/style.css?v=1">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Pioneer Daily</h1>
+    <p class="tagline">Learn Pi, one day at a time. One short lesson and a quiz of 3 questions, every day.</p>
+  </header>
+
+  <section class="signin" aria-labelledby="signin-heading">
+    <h2 id="signin-heading">Sign in with Pi</h2>
+    <p class="hint">Sign in to answer the quiz and keep your streak. Reading
+    today's lesson works without signing in.</p>
+    <p id="signin-status" class="signin-status" aria-live="polite">Not signed in.</p>
+    <button type="button" id="signin-button">Sign in with Pi</button>
+    <p id="signin-note" class="signin-note" hidden></p>
+  </section>
+
+  <section class="streak" aria-labelledby="streak-heading">
+    <h2 id="streak-heading">Your streak</h2>
+    <p id="streak-text" class="streak-text" aria-live="polite">Sign in with Pi to track your streak.</p>
+  </section>
+
+  <p class="warning"><strong>Never share your 24 word passphrase with anyone.</strong>
+  Pioneer Daily will never ask for it. The real Pi team will never ask for it either.
+  Anyone who asks is trying to steal your Pi.</p>
+
+  <section aria-labelledby="lang-heading">
+    <h2 id="lang-heading">Language</h2>
+    <div class="lang-switch" role="group" aria-label="Lesson language">
+      <button type="button" class="lang-btn active" data-lang="en">English</button>
+      <button type="button" class="lang-btn" data-lang="yo">Yoruba</button>
+      <button type="button" class="lang-btn" data-lang="pcm">Pidgin</button>
+    </div>
+  </section>
+
+  <section aria-labelledby="lesson-heading">
+    <h2 id="lesson-heading">Today's lesson</h2>
+    <div id="lesson-card" class="lesson-card" aria-live="polite">
+      <p>Loading today's lesson…</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="quiz-heading">
+    <h2 id="quiz-heading">Today's quiz</h2>
+    <p class="hint">Answer all 3 questions, then check your score. Sign in
+    with Pi first, so your score counts toward your streak.</p>
+    <form id="quiz-form">
+      <div id="quiz-questions"></div>
+      <button type="submit" id="quiz-submit">Check my score</button>
+    </form>
+    <div id="quiz-result" class="result" aria-live="polite" hidden></div>
+  </section>
+
+  <footer>
+    <p>Lessons come only from <a href="https://minepi.com/">minepi.com</a>,
+    the <a href="https://minepi.com/white-paper/">Pi white paper</a>,
+    <a href="https://support.help.minepi.com/">Pi support</a> and
+    <a href="https://developers.minepi.com/">Pi developers</a>.
+    Pioneer Daily is free. It takes no payments and holds no Pi.
+    <a href="/privacy">Privacy policy</a> · <a href="/terms">Terms of service</a>.</p>
+  </footer>
+</main>
+<script src="https://sdk.minepi.com/pi-sdk.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
